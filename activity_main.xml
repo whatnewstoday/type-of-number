@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nhập số nguyên N:"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/editTextN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="number"
+        android:hint="Nhập N"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn loại số:"
+        android:layout_marginBottom="8dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp">
+
+        <RadioButton android:id="@+id/radioEven" android:text="Số chẵn" />
+        <RadioButton android:id="@+id/radioOdd" android:text="Số lẻ" />
+        <RadioButton android:id="@+id/radioPrime" android:text="Số nguyên tố" />
+        <RadioButton android:id="@+id/radioSquare" android:text="Số chính phương" />
+        <RadioButton android:id="@+id/radioFib" android:text="Số Fibonacci" />
+        <RadioButton android:id="@+id/radioMultiple3" android:text="Chia hết cho 3" />
+
+    </RadioGroup>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/textNoResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Không có số nào thỏa mãn"
+        android:visibility="gone"
+        android:gravity="center"
+        android:textSize="16sp" />
+
+</LinearLayout>
